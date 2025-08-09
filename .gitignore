@@ -31,3 +31,24 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+bin/
+
+# IDE
+.idea/
+*.iml
+*.swp
+
+# Logs
+logs/
+*.log
+
+# Spring Boot
+application.properties
+application-dev.properties
